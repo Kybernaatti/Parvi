@@ -30,7 +30,7 @@ Traditional eDonkey/ED2K clients have grown into bloated general-purpose file ma
 
 ```bash
 # Clone the repository
-git clone [https://github.com/Kybernaatti/Parvi.git](https://github.com/Kybernaatti/Parvi.git)
+git clone https://github.com/Kybernaatti/Parvi.git
 cd Parvi
 
 # Run (update to match your runtime environment)
